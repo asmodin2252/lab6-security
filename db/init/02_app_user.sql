@@ -1,0 +1,3 @@
+CREATE USER IF NOT EXISTS 'app_sec'@'%' IDENTIFIED BY 'app_sec_pass';
+GRANT SELECT, INSERT, UPDATE, DELETE ON secdemo.* TO 'app_sec'@'%';
+FLUSH PRIVILEGES;
